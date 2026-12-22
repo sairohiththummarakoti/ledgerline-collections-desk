@@ -1,6 +1,6 @@
 # Ledgerline Collections Desk
 
-[Open the app](https://ledgerline-collections-sai26.sairohith-thummarako.chatgpt.site) · [Watch the narrated demo (5 min 54 sec)](https://ledgerline-collections-sai26.sairohith-thummarako.chatgpt.site/demo) · [Read the walkthrough](Demo-Script.md)
+[Open the app](https://sairohiththummarakoti.github.io/ledgerline-collections-desk/) · [ChatGPT Sites mirror](https://ledgerline-collections-sai26.sairohith-thummarako.chatgpt.site) · [Watch the narrated demo (5 min 54 sec)](https://ledgerline-collections-sai26.sairohith-thummarako.chatgpt.site/demo) · [Read the walkthrough](Demo-Script.md)
 
 Which customers can Finance safely contact today? This browser app checks overdue invoices against unapplied receipts, support tickets and billing contacts, then groups eligible invoices into draft reminders. It uses a local text classifier and fixed collection rules. It never sends email or applies payments.
 
