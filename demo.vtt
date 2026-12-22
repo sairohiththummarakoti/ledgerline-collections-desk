@@ -1,0 +1,422 @@
+WEBVTT
+
+00:00.450 --> 00:04.875
+Open the collections desk on October thirty
+first, twenty twenty six.
+
+00:04.890 --> 00:08.227
+Priya’s team spends about sixteen hours a
+week on collections.
+
+00:08.242 --> 00:12.355
+One of the two people covering the work
+goes on leave in March.
+
+00:12.370 --> 00:15.620
+The report lists a hundred and seventeen
+unpaid invoices.
+
+00:15.635 --> 00:17.425
+Only fifty four are overdue.
+
+00:17.440 --> 00:21.025
+The first job is to separate those from
+everything still current.
+
+00:22.450 --> 00:23.975
+Here is the first run.
+
+00:23.990 --> 00:28.279
+Twenty five invoices are eligible for a
+draft, worth just under a hundred and
+
+00:28.294 --> 00:29.900
+eighty four thousand dollars.
+
+00:29.915 --> 00:31.460
+Six need a receipt check.
+
+00:31.475 --> 00:33.265
+Nineteen have a support hold.
+
+00:33.280 --> 00:35.755
+Three go to Finance, and one is too early.
+
+00:35.770 --> 00:39.420
+The biggest opportunity is hiding in those
+nineteen support holds.
+
+00:39.435 --> 00:41.775
+Let’s check the most dangerous error first.
+
+00:43.250 --> 00:44.450
+This is Kingsway.
+
+00:44.465 --> 00:49.128
+A single bank payment of fifty one hundred
+dollars arrived on October twenty ninth
+
+00:49.143 --> 00:50.155
+with a blank memo.
+
+00:50.170 --> 00:52.680
+Two invoices match the payer and the
+amount.
+
+00:52.695 --> 00:54.685
+Picking the oldest one would be a guess.
+
+00:54.700 --> 00:58.765
+The desk blocks both reminders and asks
+Marcus to check the remittance.
+
+00:58.780 --> 01:00.895
+Neither invoice is marked paid.
+
+01:02.350 --> 01:04.875
+This distinction changes the numbers.
+
+01:04.890 --> 01:08.878
+Six late invoices worth eighty three
+thousand, four hundred and forty eight
+
+01:08.893 --> 01:10.800
+dollars are blocked for cash review.
+
+01:10.815 --> 01:14.990
+The five unique receipts are worth five
+thousand one hundred dollars less.
+
+01:15.005 --> 01:18.130
+Counting the Kingsway receipt twice would
+overstate cash.
+
+01:18.145 --> 01:21.095
+Priya can give Marcus the exact list to
+reconcile.
+
+01:22.550 --> 01:24.235
+Now open Wexler Media.
+
+01:24.250 --> 01:26.730
+The agent tagged this as an account change.
+
+01:26.745 --> 01:30.240
+The text says a promised fifteen percent
+discount is missing.
+
+01:30.255 --> 01:32.670
+The customer cannot process the invoice.
+
+01:32.685 --> 01:37.140
+A wording safeguard flags a possible
+dispute and the invoice number confirms the
+
+01:37.155 --> 01:37.755
+connection.
+
+01:37.770 --> 01:41.575
+Hannah needs to verify the discount before
+any reminder can go out.
+
+01:43.050 --> 01:45.265
+Here is where machine learning helps.
+
+01:45.280 --> 01:47.165
+Neither ticket has a category.
+
+01:47.180 --> 01:51.080
+A local text model looks at the five most
+similar examples.
+
+01:51.095 --> 01:54.370
+Negative hours affecting a project total
+resemble a bug.
+
+01:54.385 --> 01:59.338
+Replacing a departing employee without
+changing the seat count resembles routine
+
+01:59.353 --> 02:00.270
+administration.
+
+02:00.285 --> 02:02.180
+Historical tags can be wrong.
+
+02:02.195 --> 02:05.880
+Fourteen of twenty three unresolved tickets
+need clarification.
+
+02:07.350 --> 02:08.745
+Here is a mistake.
+
+02:08.760 --> 02:11.700
+The subject says urgent, which triggers the
+wording rule.
+
+02:11.715 --> 02:12.690
+Read the body.
+
+02:12.705 --> 02:16.035
+This customer only wants the computer to
+remember a login.
+
+02:16.050 --> 02:17.310
+That should be routine.
+
+02:17.325 --> 02:20.050
+But a separate ticket disputes tax on the
+invoice.
+
+02:20.065 --> 02:24.330
+Correcting the first classification alone
+should never release this account.
+
+02:24.345 --> 02:26.750
+This is why Priya can inspect the evidence.
+
+02:28.250 --> 02:31.110
+Filter for tickets that name an unpaid
+invoice.
+
+02:31.125 --> 02:34.070
+Fourteen overdue invoices have direct
+references.
+
+02:34.085 --> 02:36.510
+Eleven are marked solved in support.
+
+02:36.525 --> 02:41.100
+Those eleven alone represent two hundred
+and thirty three thousand, seven hundred
+
+02:41.115 --> 02:42.120
+and sixty dollars.
+
+02:42.135 --> 02:45.425
+There is no proof the customers accepted
+the corrections.
+
+02:45.440 --> 02:49.595
+Start with the largest balances and ask the
+account managers to confirm.
+
+02:51.050 --> 02:53.060
+Riverside Partners is first.
+
+02:53.075 --> 02:57.625
+The customer reported sixty two seats for
+thirty eight people and paused payment.
+
+02:57.640 --> 03:02.107
+Even though support closed the ticket, the
+account manager needs to check the
+
+03:02.122 --> 03:02.748
+correction.
+
+03:02.763 --> 03:04.502
+A second rule still applies.
+
+03:04.517 --> 03:09.276
+Riverside is one of the fifty largest
+accounts, so a person must read the message
+
+03:09.291 --> 03:10.160
+before contact.
+
+03:11.650 --> 03:14.725
+Run the clearance sweep in a separate
+simulation.
+
+03:14.740 --> 03:18.570
+Assume that managers clear every concern on
+those eleven accounts.
+
+03:18.585 --> 03:22.445
+Seven more invoices qualify, bringing the
+total to thirty two.
+
+03:22.460 --> 03:24.215
+Three still need a personal read.
+
+03:24.230 --> 03:26.990
+One is ninety two days late and goes to
+Dana.
+
+03:27.005 --> 03:28.400
+This is an upper bound.
+
+03:28.415 --> 03:31.680
+No one has approved those accounts or
+recovered that money.
+
+03:33.150 --> 03:35.330
+Go back to the original worklist.
+
+03:35.345 --> 03:38.200
+Here is the exact draft for Rosales
+Engineering.
+
+03:38.215 --> 03:40.305
+Both invoices are seven days late.
+
+03:40.320 --> 03:44.760
+The tool combines them into one note for
+Quentin, the active billing contact.
+
+03:44.775 --> 03:47.950
+Each amount and due date comes directly
+from the ledger.
+
+03:47.965 --> 03:52.040
+The message asks for a payment reference if
+money is already on the way.
+
+03:53.550 --> 03:55.805
+A failed card gets a different message.
+
+03:55.820 --> 03:58.625
+Both charges are beyond the seven day retry
+period.
+
+03:58.640 --> 04:01.635
+The note asks Emma to update the card
+through billing settings.
+
+04:01.650 --> 04:04.330
+It never asks for card details over email.
+
+04:04.345 --> 04:08.410
+Real deployment would check the latest
+Stripe retries and messages to avoid
+
+04:08.425 --> 04:09.770
+sending a second request.
+
+04:11.250 --> 04:12.660
+Run the first batch.
+
+04:12.675 --> 04:17.334
+Twenty five overdue invoices become twenty
+three messages because two pairs were
+
+04:17.349 --> 04:17.860
+combined.
+
+04:17.875 --> 04:21.040
+Four courtesy notes for upcoming invoices
+are separate.
+
+04:21.055 --> 04:25.065
+That creates twenty seven simulated notices
+to account managers.
+
+04:25.080 --> 04:29.045
+They have one business day to stop an
+inappropriate reminder.
+
+04:29.060 --> 04:31.205
+Watch the first row, Okafor Legal.
+
+04:32.650 --> 04:34.095
+Now add a test event.
+
+04:34.110 --> 04:38.640
+Imagine the account manager says Okafor
+Legal has a bank transfer in progress.
+
+04:38.655 --> 04:40.895
+This information is invented for the test.
+
+04:40.910 --> 04:42.465
+Record a hold with a reason.
+
+04:42.480 --> 04:44.025
+Watch the status change.
+
+04:44.040 --> 04:48.284
+The desk removes the invoice from the
+pending batch and preserves the decision in
+
+04:48.299 --> 04:48.705
+the log.
+
+04:50.150 --> 04:52.895
+Advance the simulation past the hold
+window.
+
+04:52.910 --> 04:56.660
+Twenty six drafts remain, including four
+courtesy messages.
+
+04:56.675 --> 04:58.560
+The first customer is still blocked.
+
+04:58.575 --> 05:00.135
+Run the same step again.
+
+05:00.150 --> 05:01.645
+Zero new drafts appear.
+
+05:01.660 --> 05:05.671
+This verifies that rerunning the batch in
+the same session does not create
+
+05:05.686 --> 05:06.270
+duplicates.
+
+05:06.285 --> 05:08.510
+No customer has been contacted.
+
+05:09.950 --> 05:12.145
+Check the log for the two accounts.
+
+05:12.160 --> 05:15.070
+The first two entries record the simulated
+notices.
+
+05:15.085 --> 05:16.855
+Next comes the manual hold.
+
+05:16.870 --> 05:18.637
+Only Rosales reaches the outbox.
+
+05:18.652 --> 05:23.127
+A finance reviewer can trace the decision
+without reverse engineering a score.
+
+05:23.142 --> 05:27.599
+The record of customer commitments should
+travel with the account in the real
+
+05:27.614 --> 05:28.005
+system.
+
+05:29.450 --> 05:31.935
+The result is a working local rehearsal.
+
+05:31.950 --> 05:35.350
+Priya and Dana can run it without an
+external model service.
+
+05:35.365 --> 05:40.470
+Before going live, connect fresh receipts,
+support records, the strategic account
+
+05:40.485 --> 05:42.240
+list and previous reminders.
+
+05:42.255 --> 05:45.440
+Track actual minutes, mistakes and cash
+applied.
+
+05:45.455 --> 05:49.925
+Maya wants under five hours a week and a
+third less overdue within two quarters.
+
+05:49.940 --> 05:50.935
+Those are targets.
+
+05:50.950 --> 05:53.445
+A draft alone cannot prove either one.

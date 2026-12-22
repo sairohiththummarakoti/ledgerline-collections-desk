@@ -1,0 +1,18 @@
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+# Allow only the fictional app fixture. Keep full data rooms and exports out.
+*.zip
+!snapshot.zip
+*.csv
+*.json
+!labels.json
+*.xlsx
+*.pdf
+*.mp4
